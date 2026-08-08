@@ -1,0 +1,6 @@
+pandas>=2.1
+pyarrow>=14.0
+matplotlib>=3.8
+
+[dev]
+pytest>=7.4
