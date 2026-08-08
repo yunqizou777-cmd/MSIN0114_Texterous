@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "texterous-vacancy-pipeline"
+version = "0.1.0"
+description = "Cleaning, feature engineering, duplicate/persistence detection, and EDA pipeline for Austrian online vacancy data."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.1",
+    "pyarrow>=14.0",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+vacancy-pipeline = "vacancy_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
